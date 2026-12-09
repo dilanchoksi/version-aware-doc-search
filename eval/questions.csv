@@ -1,0 +1,21 @@
+qid,version,question,why_version_matters
+q01,3.10,split an iterable into batches of n items,itertools.batched is new in 3.12
+q02,3.10,parse a TOML configuration file,tomllib is new in 3.11
+q03,3.8,remove a prefix from a string,str.removeprefix is new in 3.9
+q04,3.13,parse form data in a CGI script,cgi module removed in 3.13
+q05,3.10,run several async tasks concurrently and wait for all of them,asyncio.TaskGroup is new in 3.11
+q06,3.8,convert a datetime to an IANA time zone,zoneinfo is new in 3.9
+q07,3.8,least common multiple of integers,math.lcm is new in 3.9
+q08,3.8,cache function results with no size limit,functools.cache is new in 3.9
+q09,3.8,iterate over consecutive overlapping pairs of a sequence,itertools.pairwise is new in 3.10
+q10,3.8,structural pattern matching with a match statement,match statement is new in 3.10
+q11,3.8,merge two dictionaries with an operator,dict | operator is new in 3.9
+q12,3.13,declare a type alias,TypeAlias deprecated in 3.12 in favour of the type statement
+q13,3.12,get the current asyncio event loop,get_event_loop deprecated in 3.12
+q14,3.10,cancel async code if it takes longer than a timeout,asyncio.timeout is new in 3.11
+q15,3.10,handle multiple exceptions raised together with except star,exception groups are new in 3.11
+q16,3.13,determine the type of an image file,imghdr removed in 3.13
+q17,3.13,connect to a telnet server,telnetlib removed in 3.13
+q18,3.8,sort a list of dictionaries by a key,control: no version difference
+q19,3.13,count how many times each item appears in a list,control: no version difference
+q20,3.12,parse command line arguments,control: no version difference

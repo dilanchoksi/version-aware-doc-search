@@ -1,0 +1,5 @@
+__pycache__/
+data/raw/
+data/passages.jsonl
+data/index/
+.DS_Store
